@@ -1,0 +1,14 @@
+# Dataset
+online_retail_II.xlsx
+*.xls
+*.xlsx
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
